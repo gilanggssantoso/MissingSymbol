@@ -300,9 +300,12 @@
     }
 
     .screen {
-        padding: 20px 12px;
-        border-radius: 10px;
-    }
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 16px 8px;
+    border-radius: 0;
+}
 
     h1 {
         font-size: 1.8rem;
@@ -320,14 +323,17 @@
 
     /* Compact start screen */
     .duration-selector {
-        gap: 8px;
-        margin: 14px 0;
-    }
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin: 16px 0;
+}
 
-    .duration-btn {
-        padding: 8px 12px;
-        font-size: 0.85rem;
-    }
+.duration-btn {
+    width: 100%;
+    padding: 12px 10px;
+    font-size: 0.9rem;
+}
 
     ul {
         font-size: 0.9rem;
