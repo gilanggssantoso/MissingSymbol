@@ -292,6 +292,155 @@
             color: var(--text-primary);
             font-weight: 700;
         }
+    /* Mobile Responsive Adjustments */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+        justify-content: flex-start; /* Prevents top clipping when content grows */
+    }
+
+    .screen {
+        padding: 20px 12px;
+        border-radius: 10px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+        margin-bottom: 6px !important;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    .timer {
+        font-size: 2.5rem;
+        margin: 5px 0 15px;
+    }
+
+    /* Compact start screen */
+    .duration-selector {
+        gap: 8px;
+        margin: 14px 0;
+    }
+
+    .duration-btn {
+        padding: 8px 12px;
+        font-size: 0.85rem;
+    }
+
+    ul {
+        font-size: 0.9rem;
+        line-height: 1.5;
+        padding-left: 16px;
+    }
+
+    li {
+        margin-bottom: 6px;
+    }
+
+    .btn-primary {
+        padding: 12px 32px;
+        font-size: 1rem;
+    }
+
+    /* Keep all 5 reference & 4 question symbols on one row */
+    .symbols-row {
+        flex-wrap: nowrap;
+        gap: 6px;
+        margin: 12px 0;
+    }
+
+    .symbol-wrapper {
+        gap: 6px;
+        flex: 1;
+        min-width: 0;
+    }
+
+    .symbol-box {
+        width: 100%;
+        max-width: 58px;
+        height: 52px;
+        font-size: 24px;
+        border-radius: 8px;
+    }
+
+    .symbol-label {
+        font-size: 0.9rem;
+        padding: 2px 8px;
+    }
+
+    /* Reset the inline scale(0.7) on reference symbols for mobile */
+    #reference-symbols {
+        transform: none !important;
+        margin: 8px 0 !important;
+    }
+
+    .divider {
+        margin: 18px 0;
+    }
+
+    /* Keep all 5 answer buttons comfortably spaced in one row */
+    .options-row {
+        gap: 8px;
+        margin-top: 20px;
+    }
+
+    .option-btn {
+        flex: 1;
+        width: auto;
+        height: 52px;
+        font-size: 1.2rem;
+        border-radius: 10px;
+    }
+
+    .btn-secondary {
+        margin-top: 20px;
+        padding: 8px 20px;
+        font-size: 0.9rem;
+    }
+    /* Results Screen: Clean 2-column stats grid */
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .stat-card {
+        padding: 14px 8px;
+    }
+
+    .stat-label {
+        font-size: 0.7rem;
+        margin-bottom: 6px;
+    }
+
+    .stat-value {
+        font-size: 1.4rem;
+    }
+
+    /* Make the Stability text fit nicely in a half-width card */
+    #stat-stability {
+        font-size: 1.1rem !important;
+    }
+
+    /* Results Screen: Better proportions for Chart.js canvases */
+    .chart-container {
+        padding: 16px 8px;
+        margin-top: 20px;
+    }
+
+    .chart-title {
+        font-size: 1rem;
+        margin-bottom: 12px;
+        padding-left: 6px;
+    }
+
+    /* Give the charts enough vertical breathing room on narrow screens */
+    .chart-container canvas {
+        max-height: 220px;
+    }
+}
     </style>
 </head>
 <body>
